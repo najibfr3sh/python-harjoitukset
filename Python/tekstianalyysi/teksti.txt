@@ -1,0 +1,4 @@
+Python is a versatile and beginner-friendly programming language.
+Many students learn Python as their first programming language because its syntax is clean and readable.
+With Python, you can build web applications, analyze data, automate everyday tasks, and develop artificial intelligence models.
+Practice makes programming easier every single day!
